@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Capacitación - Plataforma Escolar</title>
+  <link rel="icon" type="./image/x-icon" href="logotec3.ico">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      background-color: #88B257;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+    }
+
+    header h2 {
+      margin: 0.5rem 0 0;
+      font-size: 1.4rem;
+      color: black;
+      font-weight: normal;
+    }
+
+    main {
+      flex: 1;
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h3 {
+      color: #009951;
+      margin-top: 2rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      line-height: 1.6;
+    }
+
+    ul {
+      margin-bottom: 2rem;
+      padding-left: 1.2rem;
+    }
+
+    ul li {
+      margin-bottom: 0.6rem;
+    }
+
+    .volver {
+      margin-top: 2rem;
+      padding: 0.6rem 1.2rem;
+      background-color: #ccc;
+      color: #333;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .volver:hover {
+      background-color: #bbb;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #eee;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Escuela Técnica N°3139</h1>
+    <h2>Capacitación para el uso de la plataforma</h2>
+  </header>
+
+  <main>
+    <h3>¿Qué es esta plataforma?</h3>
+    <p>Es una herramienta digital pensada para organizar la gestión escolar, facilitar la comunicación entre preceptores, docentes, alumnos y familias, y permitir el registro de asistencia, actividades y roles.</p>
+
+    <h3>¿Qué puede hacer cada usuario?</h3>
+    <ul>
+      <li><strong>Preceptor:</strong> Registrar familiares y estudiantes, tomar asistencia, generar reportes, gestionar cursos.</li>
+      <li><strong>Familiar:</strong> Iniciar sesión para ver asistencia, recuperar o cambiar contraseña, comunicarse con la institución.</li>
+    </ul>
+
+    <h3>¿Cómo navegar la plataforma?</h3>
+    <ul>
+      <li>Al ingresar, se muestra una pantalla de bienvenida con dos opciones: <em>Institución</em> y <em>Familiar</em>.</li>
+      <li>Si sos preceptor, accedé por <strong>Institución</strong> → <code>iniciosesionP.html</code>.</li>
+      <li>Si sos familiar, accedé por <strong>Familiar</strong> → <code>iniciosesionF.html</code>.</li>
+      <li>Desde el panel del preceptor (<code>index.html</code>) podés ir a cada módulo: registro, asistencia, reportes, etc.</li>
+      <li>Desde el panel familiar (<code>entrada.html</code>) se accede a la vista personal y recuperación de contraseña.</li>
+    </ul>
+
+    <h3>¿Dónde se guarda la información?</h3>
+    <p>Todos los datos se almacenan en una base de datos MySQL, gestionada desde <strong>phpMyAdmin</strong>. Esto permite controlar usuarios, asistencias, cursos y roles de forma segura y modular.</p>
+
+    <h3>¿Qué hago si soy nuevo?</h3>
+    <ul>
+      <li>Identificá tu rol: ¿sos preceptor o familiar?</li>
+      <li>Ingresá por la opción correspondiente en la pantalla principal.</li>
+      <li>Si no tenés usuario, pedí al preceptor que te registre.</li>
+      <li>Si olvidaste tu contraseña, usá <code>recuperar.html</code> para recibir instrucciones.</li>
+      <li>Podés consultar <code>preguntas.html</code> para resolver dudas comunes.</li>
+    </ul>
+
+    <button class="volver" onclick="location.href='entrada.html'">Volver</button>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Escuela Técnica N°3139 – Salta</p>
+  </footer>
+
+</body>
+</html>

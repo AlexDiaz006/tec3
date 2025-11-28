@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel del Preceptor</title>
+<link rel="icon" type="./image/x-icon" href="logotec3.ico">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f0f0f0;
+      color: #333;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: #88B257;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      flex-shrink: 0;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1rem;
+    }
+
+    header h2 {
+      margin: 0.5rem 0 0;
+      font-size: 1.4rem;
+      color: black;
+      font-weight: normal;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: row;
+      height: calc(100vh - 140px);
+      overflow: hidden;
+    }
+
+    .panel {
+      flex: 1;
+      max-width: 600px;
+      margin: auto;
+      background-color: white;
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+      max-height: 100%;
+      overflow-y: auto;
+    }
+
+    .panel h3 {
+      margin-top: 0;
+      color: #009951;
+      font-size: 1.4rem;
+    }
+
+    .panel p {
+      margin-bottom: 2rem;
+    }
+
+    .panel a {
+      display: block;
+      margin-bottom: 1rem;
+      padding: 0.75rem 1rem;
+      background-color: #88B257;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      text-align: center;
+      transition: background-color 0.2s ease;
+    }
+
+    .panel a:hover {
+      background-color: #76a64a;
+    }
+
+    .cerrar {
+      background-color: #ccc;
+      color: #333;
+    }
+
+    .cerrar:hover {
+      background-color: #bbb;
+    }
+
+    .imagen {
+      flex: 1;
+      background-image: url('./img/gueme.jpg');
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #eee;
+      font-size: 0.9rem;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 768px) {
+      main {
+        flex-direction: column;
+        height: auto;
+      }
+
+      .panel {
+        max-width: 100%;
+        border-radius: 0;
+        box-shadow: none;
+        max-height: none;
+      }
+
+      .imagen {
+        min-height: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Escuela Técnica N°3139</h1>
+    <h2>Panel del Preceptor</h2>
+  </header>
+
+  <main>
+    <section class="panel" aria-labelledby="titulo-panel">
+      <p>Desde aquí puede acceder a los módulos administrativos disponibles:</p>
+
+      <a href="nuevaCont.php">Nueva contraseña</a>
+            <a href="nuevaCont.php">Nueva contraseña</a>
+
+      <a href="galeria.php">Galeria</a>
+      <a href="cambiarContrasena.php">Cambiar contraseña</a>
+      <a href="blog.php">Entrar al blog</a>
+      <a href="nosotros.html">Quienes somos</a>
+      <a href="presentarCV.php">presentarCV</a>
+      <a href="verCV.php">Ver Cv subidos </a>
+      <a href="capacitacion.html">Curso de Capacitacion</a>
+      <a href="asisCurso.php">Ver cursos</a>
+      <a href="panelAdmin.php">Editar usuarios</a>
+      <a href="entrada.html" class="cerrar">Cerrar sesión</a>
+
+
+    </section>
+
+    <aside class="imagen" aria-hidden="true"></aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Escuela Técnica N°3139 – Salta</p>
+  </footer>
+
+</body>
+</html>
